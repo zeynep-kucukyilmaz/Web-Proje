@@ -2,6 +2,8 @@
 
 **Kitap Gezginleri**, roman, şiir ve tiyatro eserlerini tanıtan statik bir kitap tanıtım web sitesidir. HTML, CSS ve Bootstrap 4 ile hazırlanmıştır; mobil, tablet ve masaüstü ekranlara uyumlu (responsive) bir tasarıma sahiptir.
 
+🔗 **Canlı site:** https://zeynep-kucukyilmaz.github.io/Web-Proje/
+
 ## ✨ Özellikler
 
 - **Ana sayfa:** Bootstrap carousel ile resim galerisi ve kategori kartları (bilim kurgu, tragedya, dünya klasikleri, psikoloji, sosyoloji, edebiyat)
